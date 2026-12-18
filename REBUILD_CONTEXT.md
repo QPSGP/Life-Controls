@@ -7,7 +7,7 @@
 ## What this workspace is
 
 - **PARADOX** is the root folder. It contains:
-  - **lifeplan/** — The app we are building: **Sovereign Life Plan** (Next.js 14, Prisma, PostgreSQL). This is the *in-progress* rebuild of part of the legacy system (members, subscriptions, life plan, invoices, communications, etc.). Repo: QPSGP/Sovereign-Life-Plan, deploys on Vercel.
+  - **lifeplan/** — The app we are building: **Sovereign Life Control Tool** (Next.js 14, Prisma, PostgreSQL), live at https://life-controls.vercel.app. This is the *in-progress* rebuild of part of the legacy system (members, subscriptions, life plan, invoices, communications, etc.). Repo: QPSGP/Life-Controls, deploys on Vercel.
   - **UNIVERSA/** — The *full* legacy project (business logic, forms, and more) that we want to rebuild. It is the main reference for the complete system; lifeplan is only one part of it.
   - Other legacy folders (cube, FCA, OFFICE, WEATHERM, etc.) may also be relevant.
 

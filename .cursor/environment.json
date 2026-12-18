@@ -1,0 +1,4 @@
+{
+  "install": "[ ! -d '/agent/repos/Life-Controls' ] || cd '/agent/repos/Life-Controls' || exit $?\nbash .cursor/install.sh",
+  "start": "[ ! -d '/agent/repos/Life-Controls' ] || cd '/agent/repos/Life-Controls' || exit $?\nbash .cursor/start.sh"
+}
