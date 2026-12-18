@@ -7,7 +7,7 @@
 ## What this repo is
 
 - **PARADOX** = top-level folder (this repo). Contains the **lifeplan** app plus legacy/reference material (FCA, Label, UNIVERSA, etc.).
-- **lifeplan** = Sovereign Life Plan — Next.js 14 app (member portal + admin). Main app we’re building. Lives in `lifeplan/`.
+- **lifeplan** = Sovereign Life Control Tool — Next.js 14 app (member portal + admin). Live site: https://life-controls.vercel.app. Lives in `lifeplan/`.
 - **GitHub:** `https://github.com/QPSGP/Life-Controls` — push/pull from here. OneDrive = optional backup only.
 
 ---
@@ -30,8 +30,9 @@
 
 ## Working setup
 
-- **Primary copy:** Clone at `C:\dev\PARADOX` (or similar), open this folder in Cursor. Push to GitHub from here.
-- **Secrets:** `lifeplan/.env` — not in git. Copy from `.env.example` and set `DATABASE_URL` and other keys. Same values as any other copy (e.g. OneDrive).
+- **Windows:** Clone at `C:\dev\PARADOX` (or similar) and open this folder in Cursor.
+- **Linux / Cloud Agent:** The same repo. `.cursor/install.sh` installs PostgreSQL, dependencies, and a local `lifeplan` database. `.cursor/start.sh` starts Postgres and `npm run dev`.
+- **Secrets:** `lifeplan/.env` — not in git. Copy from `.env.example` for production keys (Stripe, `AUTH_SECRET`, a hosted `DATABASE_URL`). A Cloud Agent uses local Postgres and does not need those production secrets to boot.
 - **Run app:** `cd lifeplan && npm install && npm run dev`.
 
 ---

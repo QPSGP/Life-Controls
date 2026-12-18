@@ -11,6 +11,6 @@ When you make changes to the codebase that should go live:
 2. **Commit** with a short, clear message describing the change.
 3. **Push** to the default branch (e.g. `main`): `git push origin main`.
 
-Use PowerShell-friendly commands in this project (e.g. `Set-Location "path"; git add ...` or separate commands instead of `&&`).
+Use the shell on this machine. On Windows, PowerShell is fine (`Set-Location` instead of `&&` when that shell needs it). On Linux, including Cloud Agents, use bash.
 
 Do this at the end of the session when you've completed the user's requested work, so the deployment (e.g. Vercel) picks up the changes. If the user says not to push, skip the push step.
